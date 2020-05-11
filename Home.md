@@ -1,3 +1,1 @@
-Welcome to the Sandcastle-Builder wiki!
-
-For a proper wiki, hop over to the [page dedicated to SCB on the xkcd Time Wiki](http://xkcd-time.wikia.com/wiki/Sandcastle_Builder)
+this game is so boring dont play it just watch grass grow because even that has more possible outcomes then this game
