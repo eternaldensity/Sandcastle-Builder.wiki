@@ -1,1 +1,1 @@
-this game is so boring dont play it just watch grass grow because even that has more possible outcomes then this game
+This is a very deep incremental game about building sand castles.
